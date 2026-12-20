@@ -68,3 +68,21 @@ input[type=checkbox]{width:auto;display:inline}
  #rows p{margin:1em}fieldset{grid-template-columns:1fr 1fr}
  #rows button,#pages button{width:2.3em;height:2.3em}
 }
+.stage{background-image:url(plate.webp)}
+#art{isolation:auto;transform:none}
+#art:after{z-index:0}
+#art em{position:absolute;transform-origin:50% 0;width:1%;background:linear-gradient(90deg,#416223,#88a24a);z-index:2;border-radius:20px;pointer-events:none;translate:-50% 0;rotate:180deg}
+#art .rim{clip-path:polygon(0 38%,15% 40%,40% 41%,63% 40%,79% 38%,90% 35%,100% 35%,100% 100%,0 100%);filter:none}
+#rig{position:absolute;inset:0;width:100%;height:100%;z-index:36;opacity:0;pointer-events:none}
+#hello{transform:none;z-index:45}
+#hello span,.beauty #hello span{left:49%;top:59%;width:20%;height:8%;opacity:0;transform-origin:center 15%;background:linear-gradient(#fce6cd 0 18%,#470f1e 23% 65%,#e6656b 95%);border-radius:20% 24% 55% 55%;box-shadow:0 1px #ae3b43}
+.beauty #hello span{top:86%;left:46%;width:22%;height:9%}
+#speech,#modes{z-index:46}
+#art .shade1,.shade1 i{filter:hue-rotate(-31deg) brightness(1.32)}
+#art .shade2,.shade2 i{filter:hue-rotate(17deg) brightness(1.32)}
+#art .shade3,.shade3 i{filter:hue-rotate(-17deg) brightness(.74)}
+#art .shade4,.shade4 i{filter:hue-rotate(-57deg) saturate(.76)}
+.swatches{display:flex;flex-wrap:wrap;justify-content:center;margin:1em 0}
+.swatches button{width:27%;background:#fff;border:1px solid #e8ccbb;border-radius:12px;padding:.5em;font-size:.9em}
+.swatches i{width:90%;margin:auto}
+.swatches b{display:block;width:100%;height:10px;border-radius:10px;margin:.5em 0}
